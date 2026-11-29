@@ -2,37 +2,32 @@
 
 # 🍔 Foodie — Food Delivery App UI
 
-[![Live Output](https://img.shields.io/badge/Live%20Output-Open%20Website-22C55E?style=for-the-badge)](https://sharmavashnavi45-lgtm.github.io/Capstone-VaishnaviSharma-lab-5/)
-[![Source Code](https://img.shields.io/badge/Source%20Code-GitHub%20Repo-2563EB?style=for-the-badge)](https://github.com/sharmavashnavi45-lgtm/Capstone-VaishnaviSharma-lab-5)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](#)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](#)
-
-### 🔗 Quick Links
-- **Live Output (Website):** https://sharmavashnavi45-lgtm.github.io/Capstone-VaishnaviSharma-lab-5/
-- **Source Code (Repository):** https://github.com/sharmavashnavi45-lgtm/Capstone-VaishnaviSharma-lab-5
-- **Direct `index.html` Code:** https://github.com/sharmavashnavi45-lgtm/Capstone-VaishnaviSharma-lab-5/blob/main/index.html
+[![Responsive](https://img.shields.io/badge/Responsive-Flexbox%20%26%20Grid-22C55E?style=for-the-badge)](#)
+[![Capstone](https://img.shields.io/badge/Lab%205-Food%20Delivery-EF4444?style=for-the-badge)](#)
 
 </div>
 
 ---
 
 ## 🎯 Objective
-Build a responsive, semantic static web interface for a **Food Delivery App** using **HTML5** and **CSS3** (internal CSS, Flexbox, CSS Grid, CSS variables, animations, and media queries) for **Web Dev I — Lab Assignment 5**.
+Build a responsive, semantic static web interface for a **Food Delivery App** using **HTML5** and **CSS3** (internal CSS, Flexbox, CSS Grid, CSS variables, hover transitions, keyframe animations, and media queries).
 
-## ✨ Sections & Features
+## ✨ Key Features & Sections
 - **Header & Navigation:** Brand logo, internal links, login/sign-up buttons, and skip-to-main-content link.
 - **Hero & Search Bar:** Food delivery banner, keyframe entrance animation, and location + category search bar.
 - **Categories & Restaurants Grid:** Responsive grids for food categories and featured restaurants with ratings.
-- **Offers, Reviews & Support Form:** Promo cards, customer testimonials, accessible inquiry form, and footer with SVG social icons.
+- **Promo Offers & Testimonials:** Discount cards, customer reviews, accessible inquiry form, and footer with SVG social icons.
 
-## 📱 Breakpoints
-- **Desktop (`≥ 1024px`):** Multi-column grids & horizontal nav.
-- **Tablet (`≤ 768px`):** Stacked header & single-column cards.
-- **Mobile (`≤ 480px`):** Compact spacing & typography.
+## 📱 Responsive Breakpoints
+- **Desktop (`≥ 1024px`):** Multi-column grids and horizontal navigation.
+- **Tablet (`≤ 768px`):** Stacked header items and single-column card layout.
+- **Mobile (`≤ 480px`):** Compact spacing and scaled typography.
 
-## 🖼️ Output Preview
-![Desktop Output](screenshot-desktop.png)
-![Mobile Output](screenshot-mobile.png)
+## ▶️ How to Run Locally
+1. Clone or download this repository.
+2. Open the folder in VS Code or double-click `index.html` to view it in any web browser.
 
 ## 👩‍💻 Author
 **Vaishnavi Sharma** (`sharmavashnavi45-lgtm`)
