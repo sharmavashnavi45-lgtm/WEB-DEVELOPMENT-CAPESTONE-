@@ -36,3 +36,62 @@ The main aim of this project is to provide users with a clean and user-friendly 
 | 💻 **VS Code** | Writing and editing code |
 
 ---
+
+## ✨ Features
+
+1. **Navigation Bar** — Contains brand logo, section links, login/sign-up buttons, and a skip-to-main-content link.
+2. **Hero Section & Search Bar** — Displays a food delivery banner with a heading, CTA button, keyframe animation, and location + category search bar.
+3. **Browse by Category** — Shows popular food categories like *Pizza*, *Burgers*, *Sushi*, *Indian*, *Chinese*, and *Desserts*.
+4. **Featured Restaurants** — Displays restaurant cards with images, cuisines, and ratings.
+5. **Promo Offers** — Highlights discounts and delivery offers for users.
+6. **Customer Reviews** — Displays customer feedback and ratings.
+7. **Support / Inquiry Form** — Allows users to enter their name, email, and message with accessible labels.
+8. **Footer** — Contains quick navigation links, SVG social icons, and copyright notice.
+
+---
+
+## 📱 Responsive Design
+
+The website is designed to work on different screen sizes using **CSS Media Queries**.
+
+| Screen Type | Breakpoint |
+| :--- | :--- |
+| 🖥️ **Desktop** | `1024px` and above |
+| 📱 **Tablet** | `768px` |
+| 📲 **Mobile** | `480px` and below |
+
+---
+
+## 🎨 CSS Concepts Used
+
+* 🧩 **CSS Flexbox**
+* 📐 **CSS Grid**
+* 🎯 **CSS Variables** (`:root`)
+* 📏 **Media Queries**
+* 🖱️ **Hover Effects**
+* ⚡ **CSS Transitions** (`transition: all 0.25s ease`)
+* 🎬 **Keyframe Animations**
+* 🌑 **Box Shadows**
+* ⭕ **Border Radius**
+
+---
+
+## 📂 Project Structure
+
+```text
+Capstone-VaishnaviSharma-lab-5/
+│
+├── index.html
+├── README.md
+├── screenshot-desktop.png
+├── screenshot-mobile.png
+│
+└── images/
+    ├── hero-meal.jpg
+    ├── pizza-palace.jpg
+    ├── burger-hub.jpg
+    ├── sushi-world.jpg
+    ├── spice-route.jpg
+    ├── user-1.jpg
+    ├── user-2.jpg
+    └── user-3.jpg
