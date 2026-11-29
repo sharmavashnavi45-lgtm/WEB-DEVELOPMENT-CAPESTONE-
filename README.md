@@ -1,36 +1,26 @@
-# WEB-DEVELOPMENT-CAPESTONE-
-# Foodie — Responsive Food Delivery Web Interface
+# Foodie — Food Delivery App UI
 
-**Theme:** Food Delivery App  
-**Course:** Web Dev I — Lab Assignment 5 (Capstone)  
-**Author:** Vaishnavi Sharma  
+**Web Dev I — Lab Assignment 5 (Capstone Project)**  
+**Student:** Vaishnavi Sharma  
 
-## Overview
+## Objective
+To design and build a responsive, semantic static web interface for a Food Delivery App using **HTML5** and **CSS3** (with internal CSS, Flexbox, Grid, custom properties, and media queries).
 
-Foodie is a responsive, semantic static web interface built with **HTML5** and **CSS3** (using internal CSS within `index.html`). It showcases a modern food delivery landing and discovery experience featuring category browsing, featured restaurant cards, promotional banners, customer reviews, and an inquiry/support form.
+## Key Features & Sections
+- **Header & Navigation:** Brand logo, smooth section links, login/sign-up CTAs, and an accessible skip-to-content link.
+- **Hero Banner & Search Bar:** Headline, food showcase image, keyframe entrance animation, and a location + category filter bar.
+- **Browse by Category:** 6-column responsive grid covering *Pizza, Burgers, Sushi, Indian, Chinese,* and *Desserts*.
+- **Featured Restaurants:** Card grid displaying restaurant photos, cuisines, and ratings.
+- **Promo Offers & Testimonials:** Highlighted deal cards and customer review cards.
+- **Support / Inquiry Form:** Accessible contact form with labels, placeholders, and required fields.
+- **Footer:** Quick navigation links, inline SVG social icons, and copyright.
 
-## Implemented Sections
+## Responsive Breakpoints
+- **Desktop (`≥ 1024px`):** Full multi-column grids and horizontal navigation.
+- **Tablet (`≤ 768px`):** Stacked header and single-column card layout.
+- **Mobile (`≤ 480px`):** Scaled typography and compact section spacing.
 
-- **Header & Navigation (`<header>`, `<nav>`):** Includes the **Foodie** brand mark, internal navigation links, and Login / Sign Up buttons, plus a *"Skip to main content"* link at the top of the page.
-- **Hero & Search Bar (`<section>`):** Features a headline, value proposition, primary CTA, visual showcase image, keyframe fade/slide animation, and a location + category search bar.
-- **Browse by Category (`<section>`):** Responsive grid of food categories (*Pizza*, *Burgers*, *Sushi*, *Indian*, *Chinese*, *Desserts*) with hover transitions.
-- **Featured Restaurants (`<section>`):** Card grid (`<article>`) highlighting local restaurants with images, cuisine tags, and ratings.
-- **Promo Offers & Testimonials (`<section>`):** Highlighted deal cards and customer review cards with star ratings and avatars.
-- **Support / Inquiry Form (`<section>`):** Accessible form with associated `<label>` elements, `required` attributes, and helpful placeholders.
-- **Footer (`<footer>`):** Navigation links, inline SVG social icons, and copyright notice.
-
-## Layout & Responsive Breakpoints
-
-- **CSS Flexbox:** Used for the header bar, navigation list, search bar, form alignment, and footer layout.
-- **CSS Grid:** Used for category tiles, restaurant cards, promo offers, customer testimonials, hero split layout, and contact section.
-- **Styling & Motion:** Uses `:root` custom properties for colors, typography, radii, and shadows; relative units (`rem`, `vw`, `%`); `transition: all 0.25s ease`; and a `@keyframes` entrance animation.
-- **Breakpoints:**
-  - **Desktop (`≥ 1024px`):** Multi-column grids and horizontal navigation layout.
-  - **Tablet (`~ 768px`):** Stacks header items and transitions multi-column sections into a single-column layout (`max-width: 768px`).
-  - **Mobile (`≤ 480px`):** Adjusts root font scale and section vertical spacing for compact screens.
-
-## How to View Locally
-
-1. Clone or download this repository:
+## How to Run
+1. Clone the repository:
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/capstone-Vaishnavi-Sharma-lab5.git
+   git clone [https://github.com/sharmavashnavi45-lgtm/Capstone-VaishnaviSharma-lab-5.git](https://github.com/sharmavashnavi45-lgtm/Capstone-VaishnaviSharma-lab-5.git)
